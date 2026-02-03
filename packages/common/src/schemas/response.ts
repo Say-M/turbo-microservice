@@ -9,9 +9,11 @@ export const responseSchema = z.object({
   data: z.record(z.string(), z.any()).optional(),
   pagination: z
     .object({
-      total: z.number(),
-      page: z.number(),
+      total: z.number().optional(),
+      page: z.number().optional(),
       limit: z.number(),
+      nextCursor: z.string().optional(),
+      hasMore: z.boolean().optional(),
     })
     .optional(),
 });

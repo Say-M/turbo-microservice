@@ -18,6 +18,8 @@
     "check-types": "turbo run check-types",
     "docker:dev:up": "docker compose -f docker-compose.dev.yml up --build",
     "docker:dev:down": "docker compose -f docker-compose.dev.yml down -v",
+    "docker:infra:up": "docker compose -f docker-compose.infra.yml up --build",
+    "docker:infra:down": "docker compose -f docker-compose.infra.yml down -v",
     "docker:prod:up": "docker compose up --build -d",
     "docker:prod:down": "docker compose down -v"
   },
